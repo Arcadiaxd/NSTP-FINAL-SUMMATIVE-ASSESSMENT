@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Arc Suarez's NSTP 1 portfolio: reflections for Modules 1 to 10.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<title>Arc Suarez | NSTP 1 Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Pirata+One&display=swap">
+<style>
+:root{--sea:#1f6fa8;--deep:#0a2a4a;--paper:#f2e3bc;--ink:#3a2814;--red:#b92d1c;--gold:#e8a923;--cream:#fbf1d8;
+--d:"Pirata One","Palatino Linotype",Georgia,serif;--b:"Alegreya",Georgia,"Times New Roman",serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sea:#0d2c4c;--deep:#061528;--paper:#dccb9c;--cream:#e9dcb4}}
+:root[data-theme="dark"]{--sea:#0d2c4c;--deep:#061528;--paper:#dccb9c;--cream:#e9dcb4}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sea);color:var(--ink);font:400 19px/1.6 var(--b)}
+a{color:var(--red);font-weight:700}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{background:var(--deep);color:var(--cream);text-align:center;padding:44px 20px 0}
+.hero p{margin:0 auto 10px;max-width:46ch}
+.hero .sub{color:var(--gold);font-weight:700;font-size:1.05rem}
+.hero h1{font:400 clamp(2.8rem,10vw,5.4rem)/1 var(--d);margin:8px 0 14px;color:var(--cream);text-shadow:3px 3px 0 var(--red)}
+.hero h2{font:400 1.35rem var(--d);margin:26px 0 12px;color:var(--gold);letter-spacing:.04em}
+.route{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto;padding:0;max-width:560px}
+.route a{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--paper);color:var(--ink);font:400 1.4rem var(--d);text-decoration:none;border:3px double var(--red)}
+.route a:hover{background:var(--gold)}
+.more{margin:16px 0 0;font-size:1rem}
+.more a{color:var(--cream)}
+.wave{display:block;width:100%;height:46px;margin-top:20px}
+.wave path{fill:var(--sea)}
+.page{max-width:780px;margin:0 auto;padding:12px 16px 56px}
+section{position:relative;background:var(--paper);border:4px solid var(--ink);outline:2px solid var(--paper);outline-offset:-10px;box-shadow:7px 7px 0 rgba(0,0,0,.4);padding:30px 28px 22px;margin:34px 0}
+section:nth-of-type(odd){transform:rotate(-.35deg)}
+section:nth-of-type(even){transform:rotate(.35deg)}
+h2{font:400 clamp(1.7rem,5vw,2.3rem)/1.1 var(--d);margin:0 0 6px;color:var(--ink)}
+h2 small{display:block;font:400 1.15rem var(--d);color:var(--red);letter-spacing:.08em;margin-bottom:2px}
+h3{font:400 1.35rem var(--d);margin:18px 0 4px;color:var(--red);letter-spacing:.03em}
+p{margin:0 0 14px}
+.meta{font-style:italic;margin:0 0 6px}
+ul{margin:0 0 14px;padding-left:1.2rem}
+li{margin:5px 0}
+li::marker{color:var(--red)}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:1rem;margin:6px 0 14px}
+th,td{text-align:left;vertical-align:top;padding:7px 10px 7px 0;border-bottom:2px dotted var(--ink)}
+th{font:400 1.1rem var(--d)}
+td:first-child{white-space:nowrap;width:1%;padding-right:16px;font-weight:700}
+.r{background:var(--cream);border:2px solid var(--ink);border-left:8px solid var(--red);padding:12px 16px;margin:0 0 14px}
+.r p{margin:0}
+.src{font-size:.97rem}
+.top{text-align:right;margin:4px 0 0;font-size:.95rem}
+footer{text-align:center;color:var(--cream);font-size:.95rem;padding:8px 0 0}
+@media (max-width:560px){body{font-size:18px}section{padding:26px 18px 18px;box-shadow:5px 5px 0 rgba(0,0,0,.4);transform:none!important}.route a{width:44px;height:44px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.badge{width:170px;height:170px;margin:0 auto;border-radius:50%;background:#fff;border:5px double var(--gold);box-shadow:0 0 0 5px var(--deep),0 0 0 8px var(--red);display:grid;place-items:center;overflow:hidden}
+.badge img{display:block;width:78%;height:auto}
+section{display:flow-root}
+.wanted{float:right;width:210px;margin:2px 0 14px 22px;padding:12px 12px 14px;background:#e3c88e;color:var(--ink);border:3px solid var(--ink);outline:2px dashed var(--ink);outline-offset:-9px;text-align:center;transform:rotate(2.2deg);box-shadow:4px 4px 0 rgba(0,0,0,.35)}
+.wanted .wt{font:400 2.3rem/1 var(--d);letter-spacing:.06em;margin:4px 0 8px}
+.wanted .wf{display:grid;place-items:center;height:118px;background:var(--cream);border:3px solid var(--ink);font:400 4.2rem/1 var(--d);color:var(--red)}
+.wanted .wn{font:400 1.25rem/1.15 var(--d);margin:9px 0 6px;letter-spacing:.03em}
+.wanted .wb{font:400 1.45rem/1.1 var(--d);color:var(--red);border-top:2px solid var(--ink);padding-top:7px}
+.wanted .wb small{display:block;font:700 .72rem var(--b);color:var(--ink);letter-spacing:.14em;margin-bottom:3px}
+.tot{font:400 1.5rem var(--d);color:var(--red);margin:0 0 14px}
+@media (max-width:560px){.wanted{float:none;width:100%;max-width:250px;margin:6px auto 16px;transform:none}.badge{width:150px;height:150px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+<div class="badge"><img src="data:image/png;base64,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" alt="Straw Hat Pirates Jolly Roger: a skull wearing a straw hat above crossed bones"></div>
+<p class="sub">Arc Suarez, Institute of Computing, Davao del Norte State College</p>
+<h1>NSTP 1 Logbook</h1>
+<p>My voyage through ten modules of service, citizenship, and nation-building. 2026–2027 1st Semester.</p>
+<h2>Set your course</h2>
+<nav aria-label="Modules"><ol class="route">
+<li><a href="#m1" aria-label="Module 1">1</a></li><li><a href="#m2" aria-label="Module 2">2</a></li><li><a href="#m3" aria-label="Module 3">3</a></li><li><a href="#m4" aria-label="Module 4">4</a></li><li><a href="#m5" aria-label="Module 5">5</a></li><li><a href="#m6" aria-label="Module 6">6</a></li><li><a href="#m7" aria-label="Module 7">7</a></li><li><a href="#m8" aria-label="Module 8">8</a></li><li><a href="#m9" aria-label="Module 9">9</a></li><li><a href="#m10" aria-label="Module 10">10</a></li>
+</ol></nav>
+<p class="more"><a href="#about">About</a> &nbsp;|&nbsp; <a href="#final">Final reflection</a> &nbsp;|&nbsp; <a href="#sources">Sources</a></p>
+<svg class="wave" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C100 0 200 44 300 22 S500 0 600 22 S800 44 900 22 S1100 0 1200 22 V46 H0 Z"/></svg>
+</header>
+<div class="page">
+
+<main>
+<section id="about">
+<h2>About this logbook</h2>
+<p>This is my logbook for NSTP 1 (National Service Training Program). It collects what I learned in the ten modules and what I think about each one. I wrote the reflections in my own words and tried to keep them simple.</p>
+</section>
+
+<section id="m1">
+<h2><small>Module 1</small>Introduction to NSTP</h2><div class="wanted" aria-label="Wanted poster for Module 1"><div class="wt">WANTED</div><div class="wf">1</div><div class="wn">Intro to NSTP</div><div class="wb"><small>BOUNTY</small>฿ 100,000,000</div></div>
+<p class="meta">How national service began and why it matters</p>
+<h3>What I learned</h3>
+<div class="tbl"><table>
+<tr><th>Year</th><th>Law or event</th></tr>
+<tr><td>1935</td><td>Commonwealth Act No. 1 (National Defense Act). Required military training to build a citizen army.</td></tr>
+<tr><td>1980</td><td>Presidential Decree No. 1706 (National Service Law). Added civic welfare and law enforcement service.</td></tr>
+<tr><td>1991</td><td>Republic Act No. 7077. Reorganized the reserve force and ROTC.</td></tr>
+<tr><td>Expanded ROTC</td><td>Public concern about abuses led to calls for reform.</td></tr>
+<tr><td>2001</td><td>Republic Act No. 9163. Students can choose CWTS, LTS, or ROTC, starting School Year 2002–2003.</td></tr>
+</table></div>
+<h3>My reflection</h3>
+<div class="r"><p>Before this module, I thought NSTP was just a subject I had to pass. Now I see that national service started with military training and slowly became a way to serve the community. I like that students can choose between CWTS, LTS, and ROTC. It shows that serving the country is not only for soldiers. Even a student like me can help by teaching, cleaning up, or helping neighbors.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m2">
+<h2><small>Module 2</small>Nationalism and Citizenship Training</h2><div class="wanted" aria-label="Wanted poster for Module 2"><div class="wt">WANTED</div><div class="wf">2</div><div class="wn">Nationalism and Citizenship</div><div class="wb"><small>BOUNTY</small>฿ 200,000,000</div></div>
+<p class="meta">Rights, values, leadership, and voting</p>
+<h3>What I learned</h3>
+<ul>
+<li>The Bill of Rights (Article III of the 1987 Constitution) protects our rights, and every right comes with a responsibility.</li>
+<li>The four Filipino core values are Maka-Diyos, Maka-Tao, Maka-Bayan, and Maka-Kalikasan.</li>
+<li>Good leaders serve others. Servant leadership and the Seven Habits help young people lead.</li>
+<li>Voting is a right and a duty. Vote buying and fake news hurt elections.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>Knowing my rights protects me, but knowing my duties makes me a better citizen. Freedom of speech does not mean I can post fake things online. The four Filipino values are easy to remember and easy to practice every day. I also learned that a leader is not the person with the highest position, but the one who serves. When it is my turn to vote, I will choose by honesty and ability, not by gifts or popularity.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m3">
+<h2><small>Module 3</small>Drug and Substance Abuse Prevention and Control</h2><div class="wanted" aria-label="Wanted poster for Module 3"><div class="wt">WANTED</div><div class="wf">3</div><div class="wn">Drug Abuse Prevention</div><div class="wb"><small>BOUNTY</small>฿ 300,000,000</div></div>
+<p class="meta">Staying drug-free and knowing the law</p>
+<h3>What I learned</h3>
+<ul>
+<li>Drug abuse often starts with experimenting and can turn into dependence.</li>
+<li>Warning signs can be physical, behavioral, or emotional, like sudden mood changes.</li>
+<li>Republic Act No. 9165 (2002) punishes making and selling dangerous drugs.</li>
+<li>The law also supports treatment and rehabilitation. The DDB and PDEA lead the work.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>Drug problems can begin with a simple “just try it.” That is why I need to learn the facts and learn to say no. The warning signs help us notice early when a friend or family member needs help. I like that the law also supports rehabilitation, because people who want to recover deserve a second chance. I can help by staying drug-free, sharing correct information, and not judging people who are trying to change.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m4">
+<h2><small>Module 4</small>Disaster Awareness and Preparedness Management</h2><div class="wanted" aria-label="Wanted poster for Module 4"><div class="wt">WANTED</div><div class="wf">4</div><div class="wn">Disaster Preparedness</div><div class="wb"><small>BOUNTY</small>฿ 400,000,000</div></div>
+<p class="meta">Preparing before disasters happen</p>
+<h3>What I learned</h3>
+<ul>
+<li>The Philippines is on the Pacific Ring of Fire and the typhoon belt, so it is disaster-prone.</li>
+<li>Disaster Risk Reduction and Management (DRRM) focuses on prevention and preparation, not only rescue.</li>
+<li>Republic Act No. 10121 created a stronger system, led by the NDRRMC.</li>
+<li>A hazard is a possible danger. A disaster happens when a hazard hits a community that is not ready.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>Disasters are a normal part of life in our country, so being ready is very important. The biggest lesson for me is that preparing is better than only reacting after the damage is done. Knowing the hazards near us, having a family emergency plan, and keeping a go-bag can save lives. As a student, I can share what I learned with my family and neighbors so our community is safer.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m5">
+<h2><small>Module 5</small>Environmental Awareness and Protection</h2><div class="wanted" aria-label="Wanted poster for Module 5"><div class="wt">WANTED</div><div class="wf">5</div><div class="wn">Environment</div><div class="wb"><small>BOUNTY</small>฿ 500,000,000</div></div>
+<p class="meta">Waste, laws, and climate change</p>
+<h3>What I learned</h3>
+<ul>
+<li>Environmental education teaches people to care for nature and act on it.</li>
+<li>Republic Act No. 9003 promotes the 3Rs: Reduce, Reuse, Recycle.</li>
+<li>The Seven Environmental Principles include “everything is connected” and “everything must go somewhere.”</li>
+<li>Climate change adaptation means adjusting to its effects. Mitigation means reducing its causes.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>Small daily choices add up. Bringing a reusable bottle, separating waste, and avoiding single-use plastic are easy things I can start now. The principle that everything must go somewhere made me think about how thrown trash ends up in canals and causes floods. Climate change also makes typhoons stronger, so protecting nature is also protecting ourselves and our families.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m6">
+<h2><small>Module 6</small>National Security</h2><div class="wanted" aria-label="Wanted poster for Module 6"><div class="wt">WANTED</div><div class="wf">6</div><div class="wn">National Security</div><div class="wb"><small>BOUNTY</small>฿ 600,000,000</div></div>
+<p class="meta">Keeping the nation and its people safe</p>
+<h3>What I learned</h3>
+<ul>
+<li>National security protects the country. Human security protects people: freedom from fear and freedom from want.</li>
+<li>The seven elements are moral-spiritual consensus, cultural cohesiveness, economic solidarity, socio-political stability, ecological balance, territorial integrity, and international harmony.</li>
+<li>Threats can be human-made or natural.</li>
+<li>CWTS and LTS graduates can join the National Service Reserve Corps.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>I used to think national security was only about soldiers and borders. This module showed me that it is also about people feeling safe and having what they need to live. The seven elements show that everyone has a part, from being honest to caring for the environment. I can contribute by respecting other cultures, avoiding fake news, helping my community, and choosing peace when there is a conflict.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m7">
+<h2><small>Module 7</small>Volunteerism</h2><div class="wanted" aria-label="Wanted poster for Module 7"><div class="wt">WANTED</div><div class="wf">7</div><div class="wn">Volunteerism</div><div class="wb"><small>BOUNTY</small>฿ 700,000,000</div></div>
+<p class="meta">Helping others by choice</p>
+<h3>What I learned</h3>
+<ul>
+<li>Volunteerism is the Filipino spirit of bayanihan: helping without expecting payment.</li>
+<li>Republic Act No. 9418 (Volunteer Act of 2007) supports volunteer service.</li>
+<li>The five elements are free will, service to others, no monetary reward, community participation, and social responsibility.</li>
+<li>A good volunteer program starts by finding the real needs of the community, then setting goals.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>Volunteering means helping because I want to, not because someone forces me or pays me. I learned that good intentions are not enough. A project works best when we first ask the community what it really needs instead of guessing. I want to join more volunteer activities in school and in my barangay, because even small help can make a big difference when many people join in.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m8">
+<h2><small>Module 8</small>Peace Education</h2><div class="wanted" aria-label="Wanted poster for Module 8"><div class="wt">WANTED</div><div class="wf">8</div><div class="wn">Peace Education</div><div class="wb"><small>BOUNTY</small>฿ 800,000,000</div></div>
+<p class="meta">Human rights and building peace</p>
+<h3>What I learned</h3>
+<ul>
+<li>The Universal Declaration of Human Rights (1948) has 30 articles. It says every person has dignity and equal rights.</li>
+<li>Johan Galtung explained negative peace (no fighting) and positive peace (fairness, respect, and justice).</li>
+<li>Young people can build peace at home, in school, and in the community.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>Peace is more than just no fighting. A place can be quiet and still be unfair to some people. Real peace needs respect, justice, and listening to each other. Young people can start small: talk calmly, stop bullying, and respect people who think or live differently. If we practice peace at home and in school, it can slowly spread to the whole community.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m9">
+<h2><small>Module 9</small>Gender and Development</h2><div class="wanted" aria-label="Wanted poster for Module 9"><div class="wt">WANTED</div><div class="wf">9</div><div class="wn">Gender and Development</div><div class="wb"><small>BOUNTY</small>฿ 900,000,000</div></div>
+<p class="meta">Fair chances for everyone</p>
+<h3>What I learned</h3>
+<ul>
+<li>Sex is biological. Gender is the roles and expectations that society gives to people.</li>
+<li>Gender equality means equal chances. Gender equity means giving each person the support they need to be treated fairly.</li>
+<li>Republic Act No. 9710 (Magna Carta of Women) supports Gender and Development in the Philippines.</li>
+<li>Learning the facts about HIV and AIDS helps reduce fear and discrimination.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>I learned that many things we think are “normal” for men or women are really just expectations from society, and they can change. Everyone should have a fair chance to study, work, and lead. About HIV and AIDS, correct information is important because fear and rumors lead to discrimination. I want to treat everyone with respect and help share the right facts with the people around me.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="m10">
+<h2><small>Module 10</small>Introduction to Community-Based Engagement</h2><div class="wanted" aria-label="Wanted poster for Module 10"><div class="wt">WANTED</div><div class="wf">10</div><div class="wn">Community Engagement</div><div class="wb"><small>BOUNTY</small>฿ 1,000,000,000</div></div>
+<p class="meta">Working with communities, not just for them</p>
+<h3>What I learned</h3>
+<ul>
+<li>A community is a group of people linked by place, values, and support for one another.</li>
+<li>Community engagement goes beyond charity. People work together to solve problems.</li>
+<li>Participatory development asks who development is “for and by.” Community members help decide.</li>
+<li>A good facilitator guides the group so everyone can share ideas and feel heard.</li>
+</ul>
+<h3>My reflection</h3>
+<div class="r"><p>A community is not just a place on the map. It is people who support each other. The most important lesson for me is to work with the community and not just give things to them. Before I start any project, I should observe, listen, and ask what people need. As a future IT professional, I can use my skills to help my community in ways that match what the people there really want.</p></div>
+<p class="top"><a href="#top">Back to the map</a></p></section>
+
+<section id="final">
+<h2><small>Final log</small>Setting sail for nation-building</h2>
+<p class="tot">Total bounty collected: ฿ 5,500,000,000</p>
+<p class="meta">How can I contribute to nation-building through the values of NSTP?</p>
+<p>Nation-building is not only for presidents and soldiers. It starts with ordinary students doing small, good things every day. NSTP taught me that I can serve my country by knowing my rights and doing my duties, by being honest, and by choosing to help instead of waiting for others.</p>
+<p>I can volunteer in my barangay, help during clean-up drives, share disaster safety tips, and stay away from drugs. I can respect other people’s rights, treat everyone fairly, and speak up for peace. When I vote, I will choose leaders who are honest and capable.</p>
+<p>As an Institute of Computing student, I also want to use technology for good. I can help my community learn to spot fake news and use the internet safely. Little by little, small actions add up. This is how I want to show my love for my family, my community, and my country.</p>
+</section>
+
+<section id="sources">
+<h2><small>Sea charts</small>Sources</h2>
+<ul class="src">
+<li>Davao del Norte State College. (2026). NSTP 1 course modules 1 to 10. Institute of Computing.</li>
+<li>Commission on Higher Education, Department of National Defense, &amp; Technical Education and Skills Development Authority. (2002). Implementing Rules and Regulations of Republic Act No. 9163 (National Service Training Program Act of 2001).</li>
+<li>Official Gazette of the Republic of the Philippines. (1935). Commonwealth Act No. 1: National Defense Act.</li>
+<li>Official Gazette of the Republic of the Philippines. (1980). Presidential Decree No. 1706: National Service Law.</li>
+<li>Official Gazette of the Republic of the Philippines. (1991). Republic Act No. 7077: Citizen Armed Forces of the Philippines Reservist Act.</li>
+<li>Official Gazette of the Republic of the Philippines. Republic Act No. 9163 (2002), Republic Act No. 9165 (2002), Republic Act No. 9418 (2007), Republic Act No. 9710 (2009), and Republic Act No. 10121 (2010).</li>
+<li>Philippine Constitution. (1987). Articles II, III, and V.</li>
+<li>United Nations. (1948). Universal Declaration of Human Rights.</li>
+<li>Straw Hat Pirates Jolly Roger image from One Piece by Eiichiro Oda. Used only as a theme decoration for this school project.</li>
+<li>Galtung, J. (1969). Violence, peace, and peace research. Journal of Peace Research, 6(3).</li>
+</ul>
+</section>
+</main>
+
+<footer>NSTP 1 Final Summative Assessment, 2026–2027 1st Semester. Arc Suarez, Institute of Computing, Davao del Norte State College.</footer>
+</div>
+</body>
+</html>
